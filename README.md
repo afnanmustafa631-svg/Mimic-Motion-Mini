@@ -4,12 +4,12 @@ Gesture-Controlled Otto Humanoid
 Team: Generation of Robots
 Status: Project Proposal
 ​
-Project Overview
+Project Overview                                                                                                                
 ​
     A compact Otto-style bipedal humanoid robot (smaller than half a human arm) featuring two articulated legs, movable arms, and a movable head.
-​Recognizes predefined hand gestures using computer vision and responds with expressive walking motions, dances, and physical gestures in real time.
+​Recognizes predefined hand gestures using computer vision and responds with expressive walking motions, dances, and physical gestures in real time.                                                                                                      
 ​
-How It Works
+How It Works                              
 
 ​Gesture Detection: Captures live hand frames via camera and classifies the target gesture.
 ​Command Transmission: Sends the recognized gesture command to the microcontroller.
