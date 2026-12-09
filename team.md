@@ -1,38 +1,44 @@
-
-# Our Team
+#Generation Of Robots
 
 ## Mimic Motion Mini
 
+**Supervised by:** Prof. Tamer Medhat
+
+**Teaching Assistants:**
+- Hager Ghazi 
+- Abd El Raouf Hawash 
+
 Meet the 29 members behind our project!
+
 
 | Photo | Name |
 |---|---|
-| <img src="images/member01.jpg" width="100"> | Member 01 |
-| <img src="images/member02.jpg" width="100"> | Member 02 |
-| <img src="images/member03.jpg" width="100"> | Member 03 |
-| <img src="images/member04.jpg" width="100"> | Member 04 |
-| <img src="images/member05.jpg" width="100"> | Member 05 |
-| <img src="images/member06.jpg" width="100"> | Member 06 |
-| <img src="images/member07.jpg" width="100"> | Member 07 |
-| <img src="images/member08.jpg" width="100"> | Member 08 |
-| <img src="images/member09.jpg" width="100"> | Member 09 |
-| <img src="images/member10.jpg" width="100"> | Member 10 |
-| <img src="images/member11.jpg" width="100"> | Member 11 |
-| <img src="images/member12.jpg" width="100"> | Member 12 |
-| <img src="images/member13.jpg" width="100"> | Member 13 |
-| <img src="images/member14.jpg" width="100"> | Member 14 |
-| <img src="images/member15.jpg" width="100"> | Member 15 |
-| <img src="images/member16.jpg" width="100"> | Member 16 |
-| <img src="images/member17.jpg" width="100"> | Member 17 |
-| <img src="images/member18.jpg" width="100"> | Member 18 |
-| <img src="images/member19.jpg" width="100"> | Member 19 |
-| <img src="images/member20.jpg" width="100"> | Member 20 |
-| <img src="images/member21.jpg" width="100"> | Member 21 |
-| <img src="images/member22.jpg" width="100"> | Member 22 |
-| <img src="images/member23.jpg" width="100"> | Member 23 |
-| <img src="images/member24.jpg" width="100"> | Member 24 |
-| <img src="images/member25.jpg" width="100"> | Member 25 |
-| <img src="images/member26.jpg" width="100"> | Member 26 |
-| <img src="images/member27.jpg" width="100"> | Member 27 |
-| <img src="images/member28.jpg" width="100"> | Member 28 |
-| <img src="images/member29.jpg" width="100"> | Member 29 |
+| <img src="images/Picture112.jpg" width="100"> | أفنان مصطفى محمود محمد |
+| <img src="images/Picture172.jpg" width="100"> | فرح محمد سعيد محمد جادو |
+| <img src="images/Picture182.jpg" width="100"> | أسماء إيهاب محمد السيد |
+| <img src="images/Picture142.jpg" width="100"> | ايمان حمدي عبدالعظيم محمد |
+| <img src="images/Picture5.jpg" width="100"> | اسلام هشام عمر احمد عمر  |
+| <img src="images/Picture6.jpg" width="100"> | السيد محمد سامي سليمان  |
+| <img src="images/Picture7.jpg" width="100"> | علي محمد صلاح محمد  |
+| <img src="images/Picture8.jpg" width="100"> | كريم محمد عباس عبد القادر  |
+| <img src="images/Picture9.jpg" width="100"> | مصطفي محمد محمد رزق |
+| <img src="images/Picture10.jpg" width="100"> | ابراهيم احمد السيد ابراهيم  |
+| <img src="images/Picture11.jpg" width="100"> | محمد رضا حسن الجوهري  |
+| <img src="images/Picture12.jpg" width="100"> | عمر هيسم ابو حشيش ابو حشيش عبده معين  |
+| <img src="images/Picture13.jpg" width="100"> | مصطفي وليد مصطفي يسين سرحان  |
+| <img src="images/Picture4.jpg" width="100"> | احمد منصور محمد علي |
+| <img src="images/Picture15.jpg" width="100"> | احمد امير احمد السيد |
+| <img src="images/Picture16.jpg" width="100"> | ادهم محمد جمال عثمان  |
+| <img src="images/Picture2.jpg" width="100"> | عبد الرحمن مسعد محمد عبد الوهاب |
+| <img src="images/Picture3.jpg" width="100"> | حسين محمد محمود حسين الشرقاوي  |
+| <img src="images/Picture19.jpg" width="100"> | يوسف عبدالشافي عامر البحيري |
+| <img src="images/Picture20.jpg" width="100"> | فارس طارق عبدالمطلب ابوشعرة |
+| <img src="images/Picture21.jpg" width="100"> | رأفت محمود رأفت محمد |
+| <img src="images/Picture222.jpg" width="100"> | عمر مصطفي غازي عوض |
+| <img src="images/Picture23.jpg" width="100"> | حسن عمرو حسن أبو المعاطي | 
+| <img src="images/Picture24.jpg" width="100"> | سامي فايد محمد |
+| <img src="images/Picture25.jpg" width="100"> | فارس هاني جمال محمد |
+| <img src="images/Picture26.jpg" width="100"> | علي عامر عيسي عبد اللطيف |
+| <img src="images/Picture27.jpg" width="100"> | Name 27 |
+| <img src="images/Picture28.jpg" width="100"> | Name 28 |
+| <img src="images/Picture29.jpg" width="100"> | Name 29 |
