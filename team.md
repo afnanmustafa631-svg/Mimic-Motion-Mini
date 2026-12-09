@@ -39,6 +39,6 @@ Meet the 29 members behind our project!
 | <img src="images/Picture24.jpg" width="100"> | سامي فايد محمد |
 | <img src="images/Picture25.jpg" width="100"> | فارس هاني جمال محمد |
 | <img src="images/Picture26.jpg" width="100"> | علي عامر عيسي عبد اللطيف |
-| <img src="images/Picture27.jpg" width="100"> | Name 27 |
+| <img src="images/Picture27.jpg" width="100"> | عبد الرحمن ماهر عطيه |
 | <img src="images/Picture28.jpg" width="100"> | Name 28 |
 | <img src="images/Picture29.jpg" width="100"> | Name 29 |
