@@ -17,7 +17,7 @@ Meet the 29 members behind our project!
 | <img src="images/Picture172.jpg" width="100"> | فرح محمد سعيد محمد جادو |
 | <img src="images/Picture182.jpg" width="100"> | أسماء إيهاب محمد السيد |
 | <img src="images/Picture142.jpg" width="100"> | ايمان حمدي عبدالعظيم محمد |
-| <img src="images/Picture5.jpg" width="100"> | اسلام هشام عمر احمد عمر  |
+| <img src="images/Picture30.jpg" width="100"> | ملك محمد ذكي محمد |
 | <img src="images/Picture6.jpg" width="100"> | السيد محمد سامي سليمان  |
 | <img src="images/Picture7.jpg" width="100"> | علي محمد صلاح محمد  |
 | <img src="images/Picture8.jpg" width="100"> | كريم محمد عباس عبد القادر  |
@@ -40,5 +40,5 @@ Meet the 29 members behind our project!
 | <img src="images/Picture25.jpg" width="100"> | فارس هاني جمال محمد |
 | <img src="images/Picture26.jpg" width="100"> | علي عامر عيسي عبد اللطيف |
 | <img src="images/Picture27.jpg" width="100"> | عبد الرحمن ماهر عطيه |
-| <img src="images/Picture28.jpg" width="100"> | Name 28 |
+| <img src="images/Picture5.jpg" width="100"> | اسلام هشام عمر احمد عمر  |
 | <img src="images/Picture29.jpg" width="100"> | Name 29 |
