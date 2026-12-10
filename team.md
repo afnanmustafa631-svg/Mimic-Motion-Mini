@@ -1,8 +1,7 @@
 #Generation Of Robots
 
 ## Mimic Motion Mini
-[📄 Project Presentation](Presentation.pdf)
-
+[📄 Project Presentation](https://github.com/afnanmustafa631-svg/Mimic-Motion-Mini/raw/main/gesture-robot-presentation.pdf)
 
 **Supervised by:** Prof. Tamer Medhat
 
