@@ -1,7 +1,7 @@
 #Generation Of Robots
 
 ## Mimic Motion Mini
-
+[📄 Project Presentation](Presentation.pdf)
 
 
 **Supervised by:** Prof. Tamer Medhat
