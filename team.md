@@ -42,4 +42,4 @@ Meet the 29 members behind our project!
 | <img src="images/Picture26.jpg" width="100"> | علي عامر عيسي عبد اللطيف |
 | <img src="images/Picture27.jpg" width="100"> | عبد الرحمن ماهر عطيه |
 | <img src="images/Picture5.jpg" width="100"> | اسلام هشام عمر احمد عمر  |
-| <img src="images/Picture29.jpg" width="100"> | Name 29 |
+| <img src="images/Picture29.jpg" width="100"> | احمد ابراهيم مسعد المنشاوي |
